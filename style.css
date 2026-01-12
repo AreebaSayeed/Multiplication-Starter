@@ -1,0 +1,17 @@
+.button{
+    border-radius: 24px;
+    background-color: rgb(88, 54, 76);
+    color: aliceblue;
+    padding: 15px;
+}
+.input{
+    background-color: palevioletred;
+    padding: 15px;
+    border-radius: 20px;
+    color: aliceblue;
+}
+.error{
+    color: maroon;
+    font-size: 20px;
+    font-weight: 600px;
+}
